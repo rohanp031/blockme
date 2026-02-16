@@ -1,0 +1,8 @@
+{
+  "name": "blockme-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "@google/generative-ai": "^0.7.0"
+  }
+}

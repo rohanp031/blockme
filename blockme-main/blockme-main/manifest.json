@@ -1,0 +1,57 @@
+{
+  "manifest_version": 3,
+  "name": "blockme",
+  "description": "Pomodoro-based website blocker with XP, badges, group study, AI summaries, and quiz.",
+  "version": "3.0.0",
+
+  "icons": {
+    "16": "logo.jpg",
+    "32": "logo.jpg",
+    "64": "logo.jpg",
+    "128": "logo.jpg"
+  },
+
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "logo.jpg"
+  },
+
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+
+  "permissions": [
+    "storage",
+    "alarms",
+    "notifications",
+    "declarativeNetRequest",
+    "declarativeNetRequestWithHostAccess",
+    "declarativeNetRequestFeedback",
+    "offscreen"
+  ],
+
+  "host_permissions": [
+    "<all_urls>",
+    "https://blockme-5c871-default-rtdb.firebaseio.com/*",
+    "https://blockme-ai-quiz.parwathsrirajuk.workers.dev/*"
+  ],
+
+  "declarative_net_request": {
+    "rule_resources": []
+  },
+
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "blocked.html",
+        "blocked.js",
+        "offscreen.html",
+        "offscreen.js",
+        "assets/*",
+        "logo.jpg"
+      ],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}

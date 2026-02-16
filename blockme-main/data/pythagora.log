@@ -1,0 +1,62 @@
+2025-11-21T18:58:53.420Z INFO SharedStateManager initialized
+2025-11-21T18:58:53.421Z INFO Is remote: false
+2025-11-21T18:58:53.423Z INFO Starting Local. Installation path: c:\Users\91805\OneDrive\Desktop\New folder\React\first-project
+2025-11-21T18:58:53.424Z INFO [MainProvider] Creating new MainProvider instance...
+2025-11-21T18:58:53.426Z INFO [TabsManager] Code view listener set up at initialization
+2025-11-21T18:58:53.427Z INFO Installation path exists: c:\Users\91805\OneDrive\Desktop\New folder\React\first-project
+2025-11-21T18:58:53.429Z INFO Initializing database with URL: file:c:\Users\91805\OneDrive\Desktop\New folder\React\first-project\pythagora-core\data\database\pythagora.db
+2025-11-21T18:58:53.439Z INFO Database file exists, skipping prisma generate/push for faster startup
+2025-11-21T18:58:53.441Z INFO Database initialized successfully
+2025-11-21T18:58:53.444Z INFO [Migration] Checking for database migration...
+2025-11-21T18:58:53.766Z INFO [Migration] No migration needed
+2025-11-21T19:00:59.769Z INFO [TabsManager] First file opened, triggering split view
+2025-11-21T19:00:59.770Z INFO [MainProvider] First file opened, creating split view
+2025-11-21T19:01:44.054Z INFO [TabsManager] First file opened, triggering split view
+2025-11-21T19:01:44.055Z INFO [MainProvider] First file opened, creating split view
+2025-11-21T20:48:00.243Z INFO [TabsManager] First file opened, triggering split view
+2025-11-21T20:48:00.246Z INFO [MainProvider] First file opened, creating split view
+2025-11-21T20:48:08.004Z INFO [TabsManager] First file opened, triggering split view
+2025-11-21T20:48:08.005Z INFO [MainProvider] First file opened, creating split view
+2025-11-21T20:48:18.085Z INFO [TabsManager] First file opened, triggering split view
+2025-11-21T20:48:18.086Z INFO [MainProvider] First file opened, creating split view
+2025-11-21T20:48:26.360Z INFO [TabsManager] First file opened, triggering split view
+2025-11-21T20:48:26.361Z INFO [MainProvider] First file opened, creating split view
+2025-11-21T20:48:36.917Z INFO [TabsManager] First file opened, triggering split view
+2025-11-21T20:48:36.918Z INFO [MainProvider] First file opened, creating split view
+2025-11-21T20:48:45.493Z INFO [TabsManager] First file opened, triggering split view
+2025-11-21T20:48:45.494Z INFO [MainProvider] First file opened, creating split view
+2025-11-21T20:48:52.358Z INFO [TabsManager] First file opened, triggering split view
+2025-11-21T20:48:52.358Z INFO [MainProvider] First file opened, creating split view
+2025-11-21T20:49:00.990Z INFO [TabsManager] First file opened, triggering split view
+2025-11-21T20:49:00.991Z INFO [MainProvider] First file opened, creating split view
+2025-11-21T20:49:09.485Z INFO [TabsManager] First file opened, triggering split view
+2025-11-21T20:49:09.486Z INFO [MainProvider] First file opened, creating split view
+2025-11-21T20:49:31.743Z INFO [TabsManager] First file opened, triggering split view
+2025-11-21T20:49:31.744Z INFO [MainProvider] First file opened, creating split view
+2025-11-22T03:24:04.974Z INFO [TabsManager] First file opened, triggering split view
+2025-11-22T03:24:04.975Z INFO [MainProvider] First file opened, creating split view
+2025-11-22T03:28:30.613Z INFO Closing entire Pythagora extension...
+2025-11-22T03:28:30.635Z ERROR Error closing extension
+Error: Canceled
+Stack: Canceled: Canceled
+    at new ij (file:///c:/Users/91805/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:120021)
+    at JS.U (file:///c:/Users/91805/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:124631)
+    at Proxy.s.<computed>.n.charCodeAt.s.<computed> (file:///c:/Users/91805/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:122125)
+    at Zy.g (file:///c:/Users/91805/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:114:41133)
+    at Zy.executeCommand (file:///c:/Users/91805/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:114:40637)
+    at Object.executeCommand (file:///c:/Users/91805/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:210:101000)
+    at closeEntirePythagoraExtension (c:\Users\91805\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.5\out\extension.js:552:31)
+    at Object.deactivate (c:\Users\91805\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.5\out\extension.js:427:15)
+    at kX.eb (file:///c:/Users/91805/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:118:11850)
+    at file:///c:/Users/91805/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:118:10000
+    at Array.map (<anonymous>)
+    at kX.$ (file:///c:/Users/91805/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:118:9988)
+    at kX.terminate (file:///c:/Users/91805/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:118:10231)
+    at nN.terminate (file:///c:/Users/91805/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:914)
+    at Fs (file:///c:/Users/91805/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:402:10411)
+    at MessagePortMain.<anonymous> (file:///c:/Users/91805/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:402:6949)
+    at MessagePortMain.emit (node:events:519:28)
+    at Object.MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2949)
+Extra context: {
+  "message": "Canceled"
+}
